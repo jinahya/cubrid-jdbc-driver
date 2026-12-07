@@ -5,7 +5,7 @@ The history of deploying the drivers to the [Maven Central Repository](https://c
 ## Rules
 
 * **Never deploy every version at once.** The Central has throttled this account for a massive upload before. Deploy one batch at a time, and leave time between batches.
-* Each version uploads about 1.1 MB (jar, `-sources.jar`, `-javadoc.jar`, pom; plus signatures and checksums), so a batch of 10 is about 11 MB. All 142 versions are about 154 MB.
+* Each version uploads about 1.1 MB (jar, `-sources.jar`, `-javadoc.jar`, pom; plus signatures and checksums), so a batch of 10 is about 11 MB. All 145 versions are about 158 MB.
 * A release on the Central cannot be removed. Before each batch, make sure none of its versions has appeared as [`org.cubrid:cubrid-jdbc`](https://central.sonatype.com/artifact/org.cubrid/cubrid-jdbc); if one has, drop that module instead of deploying it.
 * Record every attempt in the [log](#log), including failures, right after it happens.
 
@@ -44,6 +44,7 @@ Newest first, 10 versions per batch. Fill in *Deployed* (date) when a batch is p
 | 13 | 10 | `8.4.3.4002`, `8.4.3.3001`, `8.4.3.1005`, `8.4.3.0150`, `8.4.1.35003`, `8.4.1.34002`, `8.4.1.33006`, `8.4.1.32003`, `8.4.1.31007`, `8.4.1.30011` | |
 | 14 | 10 | `8.4.1.29001`, `8.4.1.28003`, `8.4.1.25004`, `8.4.1.24002`, `8.4.1.23002`, `8.4.1.21001`, `8.4.1.12002`, `8.4.1.7007`, `8.4.1.6004`, `8.4.1.5002` | |
 | 15 | 2 | `8.4.1.4001`, `8.4.1.3024` | `8.4.1.3024`: 2026-11-26 (trial); `8.4.1.4001`: 2026-11-28 |
+| 16 | 3 | `10.2.9.8916`, `10.1.8.7833`, `8.4.1.26001` (on the ftp only; added after the plan was made) | |
 
 ## Log
 

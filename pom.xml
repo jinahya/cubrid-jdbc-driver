@@ -63,6 +63,7 @@
     <module>drivers/8.4.1.23002</module>
     <module>drivers/8.4.1.24002</module>
     <module>drivers/8.4.1.25004</module>
+    <module>drivers/8.4.1.26001</module>
     <module>drivers/8.4.1.28003</module>
     <module>drivers/8.4.1.29001</module>
     <module>drivers/8.4.1.30011</module>
@@ -150,6 +151,7 @@
     <module>drivers/10.1.6.7817</module>
     <module>drivers/10.1.7.7819</module>
     <module>drivers/10.1.8.7823</module>
+    <module>drivers/10.1.8.7833</module>
     <module>drivers/10.2.0.8797</module>
     <module>drivers/10.2.1.8849</module>
     <module>drivers/10.2.2.8874</module>
@@ -159,6 +161,7 @@
     <module>drivers/10.2.6.8891</module>
     <module>drivers/10.2.7.8896</module>
     <module>drivers/10.2.8.8904</module>
+    <module>drivers/10.2.9.8916</module>
     <module>drivers/10.2.10.8925</module>
     <module>drivers/10.2.11.8944</module>
     <module>drivers/10.2.12.8947</module>
